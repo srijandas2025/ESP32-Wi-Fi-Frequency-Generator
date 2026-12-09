@@ -4,9 +4,6 @@ The ESP32 Wi-Fi Frequency Generator is an experimental hardware project that use
 
 ### A Browser-Controlled PWM Signal Generator Using ESP32-WROOM-32
 
-\<p align="center">   \<img src="images/project-banner.jpg" width="800" alt="ESP32 Wi-Fi Frequency Generator"> \</p>
-
-\<p align="center">   \<b>Turn an ESP32 into a Wi-Fi-controlled frequency generator!\</b>   \<br>   Generate PWM signals, experiment with different frequencies, adjust duty cycles, and visualize waveforms using an oscilloscope — all from a web browser. \</p>
 
 ---
 
@@ -56,9 +53,6 @@ The dashboard provides a simple interface for controlling the ESP32.
 | Stop Generator    | Stop the output signal                             |
 | Generator Status  | Display current configuration and operating status |
 
-### Dashboard Preview
-
-Add your dashboard screenshot here:
 
 
 
@@ -256,16 +250,7 @@ Suggested test frequencies:
 
 ### Oscilloscope Measurements
 
-Add your experimental photographs here:
-
-| Frequency Test | Oscilloscope Screenshot |
-| -------------- | ----------------------- |
-| 1 kHz          | Add Image               |
-| 100 kHz        | Add Image               |
-| 1 MHz          | Add Image               |
-| 5 MHz          | Add Image               |
-| 10 MHz         | Add Image               |
-| Maximum Tested | Add Image               |
+## All the measurement and pictures are given in the files above .            |
 
 ---
 
